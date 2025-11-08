@@ -81,7 +81,7 @@ pip install pandas requests
 ```
 4. Install the package
 ```
-pip install <name of package>
+pip install omnicart-pipeline==0.1.1
 ```
 
 ## Usage
